@@ -1,4 +1,3 @@
-import { MarketTrendsForm } from '@/components/market-trends-form';
 
 export default function TrendsPage() {
   return (
@@ -6,10 +5,17 @@ export default function TrendsPage() {
        <div>
         <h1 className="text-2xl font-bold tracking-tight">Market Trends</h1>
         <p className="text-muted-foreground">
-          Leverage AI to analyze market trends and optimize your sales strategy.
+          The AI-powered market trends analysis has been removed.
         </p>
       </div>
-      <MarketTrendsForm />
+      <div className="flex h-full items-center justify-center rounded-lg border border-dashed bg-card">
+        <div className="text-center">
+          <p className="text-lg font-medium">Feature removed</p>
+          <p className="text-sm text-muted-foreground">
+            This feature is no longer available.
+          </p>
+        </div>
+      </div>
     </div>
   );
 }

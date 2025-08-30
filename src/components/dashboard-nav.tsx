@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
-import { Home, ShoppingCart, Carrot, LineChart, User, Bell } from 'lucide-react';
+import { Home, ShoppingCart, Carrot, User, Package } from 'lucide-react';
 import { Badge } from './ui/badge';
 
 interface DashboardNavProps {
@@ -18,7 +18,6 @@ export function DashboardNav({ isMobile = false }: DashboardNavProps) {
     { href: '/dashboard/market', label: 'Market', icon: ShoppingCart },
     { href: '/dashboard/products', label: 'My Products', icon: Carrot },
     { href: '/dashboard/orders', label: 'Orders', icon: Package, badge: '2' },
-    { href: '/dashboard/trends', label: 'Market Trends', icon: LineChart },
     { href: '/dashboard/profile', label: 'Profile', icon: User },
   ];
 
