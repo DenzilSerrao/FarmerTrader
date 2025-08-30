@@ -1,0 +1,29 @@
+import { DashboardHeader } from '@/components/dashboard-header';
+import { DashboardNav } from '@/components/dashboard-nav';
+
+export default function DashboardLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <div className="grid min-h-screen w-full md:grid-cols-[220px_1fr] lg:grid-cols-[280px_1fr]">
+      <div className="hidden border-r bg-muted/40 md:block">
+        <div className="flex h-full max-h-screen flex-col gap-2">
+          <div className="flex h-16 items-center border-b px-4 lg:px-6">
+            {/* This space can be used for the logo if needed, but header handles it */}
+          </div>
+          <div className="flex-1">
+            <DashboardNav />
+          </div>
+        </div>
+      </div>
+      <div className="flex flex-col">
+        <DashboardHeader />
+        <main className="flex flex-1 flex-col gap-4 p-4 lg:gap-6 lg:p-6 bg-secondary/30">
+          {children}
+        </main>
+      </div>
+    </div>
+  );
+}
