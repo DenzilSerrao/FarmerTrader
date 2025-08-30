@@ -56,11 +56,13 @@ export default function ProfilePage() {
                     <AvatarFallback>MR</AvatarFallback>
                 </Avatar>
                 <CardTitle className="text-2xl">Max Robinson</CardTitle>
-                <CardDescription className="flex items-center gap-2">
+                <CardDescription asChild>
+                  <div className="flex items-center gap-2">
                     Green Valley Farms
                     <Badge variant="secondary" className="flex items-center gap-1">
-                    <Verified className="h-3 w-3" /> Verified
+                      <Verified className="h-3 w-3" /> Verified
                     </Badge>
+                  </div>
                 </CardDescription>
                 </CardHeader>
                 <CardContent className="text-center text-sm text-muted-foreground px-6 pb-6">
